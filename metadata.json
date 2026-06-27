@@ -1,0 +1,6 @@
+{
+  "name": "Ideal Foundation",
+  "description": "Static website for Ideal Foundation, a non-profit organization based in Trichy, featuring bilingual support (English/Tamil).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
