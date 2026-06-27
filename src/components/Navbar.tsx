@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { useLanguage } from '../LanguageContext';
 import { Globe, Menu, X } from 'lucide-react';
+import logo from '../assets/images/logo.png';
 
 export const Navbar = () => {
   const { language, toggleLanguage, t } = useLanguage();
@@ -24,7 +25,7 @@ export const Navbar = () => {
           <div className="flex-shrink-0 flex items-center">
             <a href="#home" className="flex items-center space-x-2">
               <img 
-                src="/src/assets/images/logo.png" 
+                src={logo} 
                 alt="Ideal Foundation" 
                 className="h-12 w-auto rounded-lg shadow-sm"
                 onError={(e) => {
