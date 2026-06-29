@@ -55,9 +55,9 @@ export const translations = {
       event1Title: "Labor Day Celebration with Sanitation Workers",
       event1Desc: "The Labor Day celebration, jointly organized by Trichy Success Rotary Club and Ideal Foundation, was celebrated by honoring sanitation workers from the Srirangam area with shawls and sweets. Special guests, Mr. Vijayalayan, Director of NRI IAS Academy, and Mr. Maruthanayagam, Deputy Commissioner of the Scout and Guide Movement, delivered speeches praising the importance and dedicated service of the sanitation workers. Mrs. Radha, 7th Ward Councilor of Srirangam, gave the welcome address. Mr. Mohanraj, Founder of Ideal Foundation, explained government schemes for sanitation and unorganized sector workers.",
       event2Title: "Welfare Board Card Distribution Ceremony",
-      event2Desc: "Welfare Board Card Distribution Ceremony jointly organized by Trichy Success Rotary Club and Ideal Foundation. The ceremony was successfully held at Neduntheru, Srirangam. Former MLA Mr. Durairaj participated in the event and distributed welfare board cards to the beneficiaries. Ward 1 Councilor Mrs. Lakshmi Devi delivered the welcome address. Mr. Mohan Raj, Founder of Ideal Foundation, explained the various welfare schemes implemented by the Tamil Nadu Government for unorganized workers, the necessity of welfare board membership, and its benefits. Unorganized workers from various professions participated and received their welfare board cards. Location: Neduntheru, Melur, Srirangam, Trichy – 620006.",
+      event2Desc: "Welfare Board Card Distribution Ceremony jointly organized by Trichy Success Rotary Club and Ideal Foundation. The ceremony was successfully held at Neduntheru, Srirangam. former chairperson Mr. Durairaj participated in the event and distributed welfare board cards to the beneficiaries. Ward 1 Councilor Mrs. Lakshmi Devi delivered the welcome address. Mr. Mohan Raj, Founder of Ideal Foundation, explained the various welfare schemes implemented by the Tamil Nadu Government for unorganized workers, the necessity of welfare board membership, and its benefits. Unorganized workers from various professions participated and received their welfare board cards. Location: Neduntheru, Melur, Srirangam, Trichy – 620006.",
       event3Title: "Labor Day Registration Camp",
-      event3Desc: "On the occasion of May 1st Labor Day, a special camp was held at Srirangam Girls Higher Secondary School on behalf of Ideal Foundation for registration with the Tamil Nadu Unorganized Workers Welfare Board."
+      event3Desc: "On the occasion of May 1st Labor Day, a special camp was held at Srirangam Girls Higher Secondary School on behalf of Ideal Foundation for registration with the Tamil Nadu Unorganized Workers Welfare Board.\n\nA welfare card distribution ceremony, jointly organized by the Tiruchirappalli Success Rotary and Ideal Foundation, was held at the Girls' Higher Secondary School located in Srirangam, Trichy 6 area.In this event, Mr. Vijayalayan, the founder of NR IAS Academy, participated as the chief guest and distributed the welfare cards. Ward 3 Corporation Councilor Mr. M. S. Mani delivered the welcome address. Ward 7 Corporation Councilor Mrs. Radha delivered the vote of thanks. Furthermore, the founder of Ideal Foundation spoke in detail explaining the various government welfare schemes available for unorganised sector workers and their benefits. Many members of the public and workers attended this event and benefited from it."
     },
     gallery: {
       title: "Our Gallery",
@@ -71,8 +71,8 @@ export const translations = {
       title: "Get in Touch",
       subtitle: "Have questions about government welfare schemes or want to support our foundation? Contact us directly.",
       address: "45A, Dakkar road, Woraiyur, Trichy - 620003",
-      email: "idealfoundationtrichy@gmail.com",
-      phone: "+91 72000 98887, +91 72002 64414",
+      email: "Cyberinfotry@gmail.com, idealfssai@gmail.com",
+      phone: "9894071353, 7200264414",
       formName: "Full Name",
       formEmail: "Email Address",
       formPhone: "Phone Number",
@@ -140,7 +140,7 @@ export const translations = {
       event2Title: "நலவாரிய அட்டை வழங்கும் விழா",
       event2Desc: "திருச்சி – 6, ஸ்ரீரங்கம், நெடுந்தெருவில் திருச்சிராப்பள்ளி சக்சஸ் ரோட்டரி சங்கம் மற்றும் ஐடியல் ஃபவுண்டேஷன் இணைந்து நலவாரிய அட்டை வழங்கும் விழாவை சிறப்பாக நடத்தின. இந்நிகழ்வில் முன்னாள் சட்டமன்ற உறுப்பினர் திரு. துரைராஜ் அவர்கள் கலந்து கொண்டு நலவாரிய அட்டைகளை பயனாளிகளுக்கு வழங்கினார். வார்டு 1 மாமன்ற உறுப்பினர் திருமதி லட்சுமி தேவி அவர்கள் வரவேற்புரையாற்றினார். ஐடியல் ஃபவுண்டேஷன் நிறுவனர் திரு. மோகன் ராஜ் அவர்கள், அமைப்புசாரா தொழிலாளர்களுக்காக தமிழக அரசால் செயல்படுத்தப்படும் பல்வேறு நலத்திட்டங்கள், நலவாரிய உறுப்பினர் சேர்க்கையின் அவசியம் மற்றும் அதன் பயன்கள் குறித்து விளக்கமளித்தார். இந்நிகழ்ச்சியில் பல்வேறு தொழில்களைச் சார்ந்த அமைப்புசாரா தொழிலாளர்கள் கலந்து கொண்டு நலவாரிய அட்டைகளைப் பெற்றுக் கொண்டனர். இடம்: நெடுந்தெரு, மேலூர், ஸ்ரீரங்கம், திருச்சி – 620006",
       event3Title: "தொழிலாளர் தின பதிவு முகாம்",
-      event3Desc: "மே 1 தொழிலாளர்கள் தினத்தை முன்னிட்டு ஸ்ரீரங்கம் பெண்கள் மேல்நிலை பள்ளியில் ஐடியல் பவுண்டேஷன் சார்பாக தமிழ்நாடு அமைப்புசாரா தொழிலாளர் நல வாரியத்தில் பதிவு செய்வதற்கான சிறப்பு முகாம் நடைபெற்றது."
+      event3Desc: "மே 1 தொழிலாளர்கள் தினத்தை முன்னிட்டு ஸ்ரீரங்கம் பெண்கள் மேல்நிலை பள்ளியில் ஐடியல் பவுண்டேஷன் சார்பாக தமிழ்நாடு அமைப்புசாரா தொழிலாளர் நல வாரியத்தில் பதிவு செய்வதற்கான சிறப்பு முகாம் நடைபெற்றது.\n\nதிருச்சிராப்பள்ளி சக்சஸ் ரோட்டரி மற்றும் ஐடியல் பவுண்டேஷன் இணைந்து நடத்திய நலவாரிய அட்டை வழங்கும் விழா\nஸ்ரீரங்கம், திருச்சி 6 பகுதியில் அமைந்துள்ள பெண்கள் மேல்நிலைப் பள்ளியில் நலவாரிய அட்டை வழங்கும் விழா நடைபெற்றது.\nஇவ்விழாவில் NR IAS Academy நிறுவனரான திரு. விஜயாலயன் அவர்கள் சிறப்பு விருந்தினராக கலந்து கொண்டு நலவாரிய அட்டைகளை வழங்கினார்.\nவார்டு 3 மாநகராட்சி உறுப்பினர் திரு. எம். எஸ். மணி அவர்கள் வரவேற்புரையாற்றினார். வார்டு 7 மாநகராட்சி உறுப்பினர் திருமதி. ராதா அவர்கள் நன்றியுரையாற்றினார்.\nமேலும், ஐடியல் பவுண்டேஷன் நிறுவனர் அவர்கள் அமைப்பு சாரா தொழிலாளர்களுக்கான அரசின் பல்வேறு நலத்திட்டங்கள் மற்றும் அவற்றின் பயன்கள் குறித்து விளக்கமாக எடுத்துரைத்தார்.\nஇந்நிகழ்வில் பொதுமக்கள் மற்றும் தொழிலாளர்கள் பலர் கலந்து கொண்டு பயனடைந்தனர்."
     },
     gallery: {
       title: "எங்கள் புகைப்பட தொகுப்பு",
@@ -154,8 +154,8 @@ export const translations = {
       title: "தொடர்பு கொள்ள",
       subtitle: "அரசு நலத்திட்டங்கள் பற்றிய சந்தேகங்களா அல்லது எங்களது சமூகப் பணிகளுக்கு ஆதரவளிக்க விரும்புகிறீர்களா? எங்களை உடனே தொடர்பு கொள்ளவும்.",
       address: "45A, டக்கர் சாலை, உறையூர், திருச்சி - 620003",
-      email: "idealfoundationtrichy@gmail.com",
-      phone: "+91 72000 98887, +91 72002 64414",
+      email: "Cyberinfotry@gmail.com, idealfssai@gmail.com",
+      phone: "9894071353, 7200264414",
       formName: "முழு பெயர்",
       formEmail: "மின்னஞ்சல் முகவரி",
       formPhone: "தொலைபேசி எண்",

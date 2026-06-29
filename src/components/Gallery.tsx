@@ -25,7 +25,7 @@ export const Gallery = () => {
     { id: 2, category: 'events', title: 'Labor Day Event Sweets Distribution', desc: 'Honoring Sanitation Workers', img: event1img2 },
     { id: 3, category: 'community', title: 'Sweets & Shawl Presentation', desc: 'Labor Day Celebration', img: event1img3 },
     { id: 4, category: 'events', title: 'Welfare Card Distribution Ceremony', desc: 'Neduntheru, Srirangam', img: event2img1 },
-    { id: 5, category: 'events', title: 'Former MLA Mr. Durairaj presiding', desc: 'Distributing Welfare Cards', img: event2img2 },
+    { id: 5, category: 'events', title: 'Former Chairperson Mr. Durairaj presiding', desc: 'Distributing Welfare Cards', img: event2img2 },
     { id: 6, category: 'events', title: 'Beneficiary Card Registration', desc: 'Welfare Card Distribution', img: event2img3 },
     { id: 7, category: 'events', title: 'Community Card Distribution Gathering', desc: 'Welfare Board Membership Campaign', img: event2img4 },
     { id: 8, category: 'events', title: 'Labor Day Registration Camp', desc: 'Srirangam Girls Higher Secondary School', img: event3img1 },
